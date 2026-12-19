@@ -1,0 +1,18 @@
+{
+  "guncelleme": "2026-12-19T12:05:00+03:00",
+  "fonlar": {
+    "KLU": {"fiyat": 5.4230, "gunluk": 0.10, "tarih": "2026-12-18"},
+    "ZPO": {"fiyat": 1.1722, "gunluk": 0.10, "tarih": "2026-12-18"},
+    "GNP": {"fiyat": 1.6488, "gunluk": 0.10, "tarih": "2026-12-18"},
+    "URA": {"fiyat": 1.4150, "gunluk": 2.10, "tarih": "2026-12-18"},
+    "IKV": {"fiyat": 1.6971, "gunluk": 0.10, "tarih": "2026-12-18"},
+    "AFA": {"fiyat": 1.3407, "gunluk": 0.92, "tarih": "2026-10-07"},
+    "AFV": {"fiyat": 0.6016, "gunluk": 1.15, "tarih": "2026-10-23"},
+    "GTM": {"fiyat": 7.5875, "gunluk": 0.75, "tarih": "2026-10-12"}
+  },
+  "izlenen": {
+    "BAKIR": {"ad": "Bakır (LME)", "fiyat": 11501, "birim": "$/ton", "degisim": -1.3, "tarih": "2026-12-15", "not": "1 yılın en düşüğü"},
+    "BIST30": {"ad": "BIST 30", "fiyat": 10845.76, "birim": "puan", "degisim": -1.05, "tarih": "2026-12-18"}
+  },
+  "ozet": "Altın hafta boyunca sert dalgalandı; gram altın 6.000 TL civarında ve ons tarafındaki geri çekilme PAXG ile Garanti XAU'yu birlikte etkiliyor. Bakır LME'de bir yılın en düşük seviyesine (~11.500 $/ton) gerilerken BIST 30 cuma günü %1,05 kayıpla kapandı; URA (enerji fonu) ise %2,1 ile fonların en güçlüsü oldu."
+}
