@@ -1,18 +1,18 @@
 {
-  "guncelleme": "2026-12-19T21:30:00+03:00",
+  "guncelleme": "2026-12-20T10:30:00+03:00",
   "fonlar": {
     "KLU": {"fiyat": 5.4230, "gunluk": 0.10, "tarih": "2026-12-18"},
     "ZPO": {"fiyat": 1.1722, "gunluk": 0.10, "tarih": "2026-12-18"},
     "GNP": {"fiyat": 1.6488, "gunluk": 0.10, "tarih": "2026-12-18"},
     "URA": {"fiyat": 1.4150, "gunluk": 2.10, "tarih": "2026-12-18"},
     "IKV": {"fiyat": 1.6971, "gunluk": 0.10, "tarih": "2026-12-18"},
-    "AFA": {"fiyat": 1.3407, "gunluk": 0.92, "tarih": "2026-10-07"},
-    "AFV": {"fiyat": 0.6016, "gunluk": 1.15, "tarih": "2026-10-23"},
+    "AFA": {"fiyat": 1.2149, "gunluk": 2.35, "tarih": "2026-12-18"},
+    "AFV": {"fiyat": 0.5767, "gunluk": 0.26, "tarih": "2026-12-18"},
     "GTM": {"fiyat": 7.5875, "gunluk": 0.75, "tarih": "2026-10-12"}
   },
   "izlenen": {
-    "BAKIR": {"ad": "Bakır (LME)", "fiyat": 11866, "birim": "$/ton", "degisim": -0.22, "tarih": "2026-12-18", "not": "15 Aralık dibinden (~11.510) toparlandı; haftalık -%1,2"},
+    "BAKIR": {"ad": "Bakır (LME)", "fiyat": 11866, "birim": "$/ton", "degisim": -0.22, "tarih": "2026-12-18", "not": "15 Aralık'taki 1 yılın en düşüğünden (~11.500) toparlandı"},
     "BIST30": {"ad": "BIST 30", "fiyat": 13918.55, "birim": "puan", "degisim": 1.51, "tarih": "2026-12-18"}
   },
-  "ozet": "AB'de ESMA'nın MiCA kapsamında lisanslı kripto platformlarına USDT gibi izinsiz stablecoin'leri kaldırmaları için verdiği 8 Ocak 2027 süresi yaklaşırken, cuma günü ons altın %1,6 ve gram altın %1,3 gerileyerek 6.073 TL'ye indi, BTC ise hafta sonu %7 civarı sıçrayarak 47 bin doları aştı ve BNB ile SOL da %6-10 yükseldi. Borsa İstanbul'da BIST 30 %1,51 yükselişle 13.918 puana çıkarken LME bakır 15 Aralık dibinden 11.866 $/ton'a toparlandı, USD/TL 51,41 ve ECB'nin 25 baz puanlık faiz artışıyla euro/TL 54,97 oldu; fonlarda URA (enerji) %2,1 ile öne çıktı."
+  "ozet": "AB'de MiCA kapsamındaki USDT kısıtlamaları sürüyor: Bybit EU 14 Aralık'ta euro ile USDT alımını durdurdu ve USDT spot çiftlerini 8 Ocak 2027'de kaldıracak; hafta sonu gram altın %1,3 düşüşle 6.030 TL'ye, ons altın 3.648 dolara gerilerken BTC %0,9 kayıpla 46.500 dolar civarında, BNB ve SOL ise %0,6 ekside. Cuma günü BIST 30 %1,51 yükselişle 13.918 puanda kapandı, LME bakır 11.866 $/ton ile 15 Aralık'taki bir yıllık dibinin üzerinde kaldı, USD/TL 51,42 ve euro/TL 54,87 seviyesinde; fonlarda AFA %2,35 ve URA (enerji) %2,10 ile öne çıktı."
 }
