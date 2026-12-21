@@ -1,45 +1,45 @@
 {
-  "guncelleme": "2026-12-21T00:20:00+03:00",
+  "guncelleme": "2026-12-21T10:20:36+03:00",
   "fonlar": {
     "KLU": {
-      "fiyat": 5.423,
-      "gunluk": 0.1,
-      "tarih": "2026-12-18"
+      "fiyat": 5.4389,
+      "gunluk": 0.29,
+      "tarih": "2026-12-21"
     },
     "ZPO": {
-      "fiyat": 1.1722,
-      "gunluk": 0.1,
-      "tarih": "2026-12-18"
+      "fiyat": 1.1758,
+      "gunluk": 0.3,
+      "tarih": "2026-12-21"
     },
     "GNP": {
-      "fiyat": 1.6488,
-      "gunluk": 0.1,
-      "tarih": "2026-12-18"
+      "fiyat": 1.6539,
+      "gunluk": 0.31,
+      "tarih": "2026-12-21"
     },
     "URA": {
-      "fiyat": 1.415,
-      "gunluk": 2.1,
-      "tarih": "2026-12-18"
+      "fiyat": 1.4415,
+      "gunluk": 1.87,
+      "tarih": "2026-12-21"
     },
     "IKV": {
-      "fiyat": 1.6971,
-      "gunluk": 0.1,
-      "tarih": "2026-12-18"
+      "fiyat": 1.7023,
+      "gunluk": 0.31,
+      "tarih": "2026-12-21"
     },
     "AFA": {
-      "fiyat": 1.2149,
-      "gunluk": 2.35,
-      "tarih": "2026-12-18"
+      "fiyat": 1.2402,
+      "gunluk": 2.09,
+      "tarih": "2026-12-21"
     },
     "AFV": {
-      "fiyat": 0.5767,
-      "gunluk": 0.26,
-      "tarih": "2026-12-18"
+      "fiyat": 0.5831,
+      "gunluk": 1.1,
+      "tarih": "2026-12-21"
     },
     "GTM": {
-      "fiyat": 7.5875,
-      "gunluk": 0.75,
-      "tarih": "2026-10-12"
+      "fiyat": 6.9582,
+      "gunluk": 0.98,
+      "tarih": "2026-12-21"
     }
   },
   "izlenen": {
@@ -53,11 +53,12 @@
     },
     "BIST30": {
       "ad": "BIST 30",
-      "fiyat": 13918.55,
+      "fiyat": 14083.65,
       "birim": "puan",
-      "degisim": 1.51,
-      "tarih": "2026-12-18"
+      "degisim": 1.19,
+      "tarih": "2026-12-21",
+      "not": "Gün içi, saat 10:04 (gecikmeli veri)"
     }
   },
-  "ozet": "AB'de MiCA kaynaklı USDT kısıtlamaları sürüyor ve Bybit EU'nun USDT spot çiftlerini 8 Ocak 2027'de kaldırması bekleniyor; pazar günü BTC %2,3 düşüşle 46.200 dolara, ONDO %7 kayıpla 0,21 dolara gerilerken gram altın 6.030 TL, ons altın 3.647 dolar ile %1,3-1,6 ekside kaldı. Cuma günü BIST 30 %1,51 yükselişle 13.918 puanda kapanırken LME bakır 11.866 $/ton ile 15 Aralık'taki bir yıllık dibinin üzerinde tutundu, USD/TL 51,41 ve euro/TL 55,19 oldu, gümüş %1 geriledi; fonlarda AFA %2,35 ve URA (enerji) %2,10 ile öne çıktı."
+  "ozet": "AB'de MiCA kaynaklı USDT kısıtlamaları sürerken Bybit EU USDT spot çiftlerini 8 Ocak 2027'de kaldırmaya hazırlanıyor, Tether da 18 Aralık'ta Tezos ve Kava ağlarında USDT ihracını durdurdu; kriptoda BTC %1,6 düşüşle 45.600 dolara, ONDO ise yaklaşık %14 kayıpla 0,19 dolar civarında yeni dibine geriledi. Pazartesi sabahı BIST 30 %1,19 yükselişle 14.084 puana çıkarken gram altın 6.047 TL, ons altın 3.655 dolar, gümüş %0,6 artışla 42,90 dolar, USD/TL 51,44 ve euro/TL 54,99 seviyesinde işlem gördü; fonlarda AFA %2,09, URA (enerji) %1,87 ve AFV %1,10 ile öne çıktı, LME bakır ise cuma günü 11.866 $/ton oldu."
 }
