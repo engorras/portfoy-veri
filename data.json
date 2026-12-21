@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T10:20:36+03:00",
+  "guncelleme": "2026-12-21T21:19:34+03:00",
   "fonlar": {
     "KLU": {
       "fiyat": 5.4389,
@@ -45,20 +45,20 @@
   "izlenen": {
     "BAKIR": {
       "ad": "Bakır (LME)",
-      "fiyat": 11866,
+      "fiyat": 12056,
       "birim": "$/ton",
-      "degisim": -0.22,
-      "tarih": "2026-12-18",
-      "not": "15 Aralık'taki 1 yılın en düşüğünden (~11.500) toparlandı"
+      "degisim": 0.8,
+      "tarih": "2026-12-21",
+      "not": "Gün içi, 13:35 TSİ; öncesinde 12.180 ile 10 Aralık'tan beri en yüksek"
     },
     "BIST30": {
       "ad": "BIST 30",
-      "fiyat": 14083.65,
+      "fiyat": 14054.83,
       "birim": "puan",
-      "degisim": 1.19,
+      "degisim": 0.98,
       "tarih": "2026-12-21",
-      "not": "Gün içi, saat 10:04 (gecikmeli veri)"
+      "not": "Kapanış"
     }
   },
-  "ozet": "AB'de MiCA kaynaklı USDT kısıtlamaları sürerken Bybit EU USDT spot çiftlerini 8 Ocak 2027'de kaldırmaya hazırlanıyor, Tether da 18 Aralık'ta Tezos ve Kava ağlarında USDT ihracını durdurdu; kriptoda BTC %1,6 düşüşle 45.600 dolara, ONDO ise yaklaşık %14 kayıpla 0,19 dolar civarında yeni dibine geriledi. Pazartesi sabahı BIST 30 %1,19 yükselişle 14.084 puana çıkarken gram altın 6.047 TL, ons altın 3.655 dolar, gümüş %0,6 artışla 42,90 dolar, USD/TL 51,44 ve euro/TL 54,99 seviyesinde işlem gördü; fonlarda AFA %2,09, URA (enerji) %1,87 ve AFV %1,10 ile öne çıktı, LME bakır ise cuma günü 11.866 $/ton oldu."
+  "ozet": "AB'deki MiCA kısıtlamaları kapsamında Bybit EU, USDT spot çiftlerini 8 Ocak 2027'de kaldırmaya hazırlanırken Tether Tezos ve Kava ağlarında USDT ihracını durdurdu; ONDO, şirketin kontrolüne ilişkin mahkeme kararının ardından 24 saatte %20'yi aşan düşüşle 0,156 dolara, BTC 45.000 dolar civarına, SOL ise 57,6 dolara geriledi. Bakır, Şili'deki Los Bronces madeninin 10 gün durdurulması ve zayıf dolarla gün içinde 12.000 doların üzerine çıkarken BIST 30 günü %0,98 artıda 14.055 puandan kapattı; ons altın %1,06 düşüşle 3.639 dolara, gram altın yaklaşık 6.018 TL'ye, ons gümüş %1,10 düşüşle 42,28 dolara indi, USD/TL 51,44 ve euro/TL 55,06 oldu, fonlarda ise AFA %2,09 ve URA (enerji) %1,87 günlük getiriyle öne çıktı."
 }
