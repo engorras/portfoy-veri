@@ -1,40 +1,40 @@
 {
-  "guncelleme": "2026-12-21T21:19:34+03:00",
+  "guncelleme": "2026-12-22T10:45:00+03:00",
   "fonlar": {
     "KLU": {
-      "fiyat": 5.4389,
-      "gunluk": 0.29,
-      "tarih": "2026-12-21"
+      "fiyat": 5.4441,
+      "gunluk": 0.1,
+      "tarih": "2026-12-22"
     },
     "ZPO": {
-      "fiyat": 1.1758,
-      "gunluk": 0.3,
-      "tarih": "2026-12-21"
+      "fiyat": 1.177,
+      "gunluk": 0.1,
+      "tarih": "2026-12-22"
     },
     "GNP": {
-      "fiyat": 1.6539,
-      "gunluk": 0.31,
-      "tarih": "2026-12-21"
+      "fiyat": 1.6556,
+      "gunluk": 0.1,
+      "tarih": "2026-12-22"
     },
     "URA": {
-      "fiyat": 1.4415,
-      "gunluk": 1.87,
-      "tarih": "2026-12-21"
+      "fiyat": 1.4648,
+      "gunluk": 1.62,
+      "tarih": "2026-12-22"
     },
     "IKV": {
-      "fiyat": 1.7023,
-      "gunluk": 0.31,
-      "tarih": "2026-12-21"
+      "fiyat": 1.7041,
+      "gunluk": 0.1,
+      "tarih": "2026-12-22"
     },
     "AFA": {
-      "fiyat": 1.2402,
-      "gunluk": 2.09,
-      "tarih": "2026-12-21"
+      "fiyat": 1.2668,
+      "gunluk": 2.14,
+      "tarih": "2026-12-22"
     },
     "AFV": {
-      "fiyat": 0.5831,
-      "gunluk": 1.1,
-      "tarih": "2026-12-21"
+      "fiyat": 0.5883,
+      "gunluk": 0.89,
+      "tarih": "2026-12-22"
     },
     "GTM": {
       "fiyat": 6.9582,
@@ -45,20 +45,20 @@
   "izlenen": {
     "BAKIR": {
       "ad": "Bakır (LME)",
-      "fiyat": 12056,
+      "fiyat": 12020.5,
       "birim": "$/ton",
-      "degisim": 0.8,
+      "degisim": 0.35,
       "tarih": "2026-12-21",
-      "not": "Gün içi, 13:35 TSİ; öncesinde 12.180 ile 10 Aralık'tan beri en yüksek"
+      "not": "LME 21 Aralık kapanışı; gün içi 11.982,5–12.077 aralığı"
     },
     "BIST30": {
       "ad": "BIST 30",
-      "fiyat": 14054.83,
+      "fiyat": 13994.49,
       "birim": "puan",
-      "degisim": 0.98,
-      "tarih": "2026-12-21",
-      "not": "Kapanış"
+      "degisim": -0.43,
+      "tarih": "2026-12-22",
+      "not": "Gün içi, ~10:00 TSİ (15 dk gecikmeli)"
     }
   },
-  "ozet": "AB'deki MiCA kısıtlamaları kapsamında Bybit EU, USDT spot çiftlerini 8 Ocak 2027'de kaldırmaya hazırlanırken Tether Tezos ve Kava ağlarında USDT ihracını durdurdu; ONDO, şirketin kontrolüne ilişkin mahkeme kararının ardından 24 saatte %20'yi aşan düşüşle 0,156 dolara, BTC 45.000 dolar civarına, SOL ise 57,6 dolara geriledi. Bakır, Şili'deki Los Bronces madeninin 10 gün durdurulması ve zayıf dolarla gün içinde 12.000 doların üzerine çıkarken BIST 30 günü %0,98 artıda 14.055 puandan kapattı; ons altın %1,06 düşüşle 3.639 dolara, gram altın yaklaşık 6.018 TL'ye, ons gümüş %1,10 düşüşle 42,28 dolara indi, USD/TL 51,44 ve euro/TL 55,06 oldu, fonlarda ise AFA %2,09 ve URA (enerji) %1,87 günlük getiriyle öne çıktı."
+  "ozet": "USDT 1 dolar pegine yakın işlem görse de BTC ve altındaki düşüşlerin Tether'ın rezerv fazlasından 6 milyar doları aşkın kısmı silmiş olabileceğine dair haberler ve USDT piyasa değerinin 172 milyar doların altına inmesi rezerv kaygılarını yeniden gündeme getirdi; kriptoda ONDO 24 saatte %20'yi aşan düşüşünü sürdürürken BTC 45.000 dolar, SOL 57-58 dolar civarında seyretti. Ons altın %0,42 düşüşle 3.602 dolara, gram altın yaklaşık 6.067 TL'ye gerilerken USD/TL 51,45, euro/TL 55,14 oldu; LME bakır %0,35 artıyla 12.020 doların üzerinde kapanırken BIST 30 güne %0,43 ekside 13.994 puanla başladı, fonlarda ise AFA %2,14 ve URA (enerji) %1,62 günlük getiriyle öne çıktı."
 }
