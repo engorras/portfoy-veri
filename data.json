@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-22T10:45:00+03:00",
+  "guncelleme": "2026-12-22T21:30:00+03:00",
   "fonlar": {
     "KLU": {
       "fiyat": 5.4441,
@@ -45,20 +45,20 @@
   "izlenen": {
     "BAKIR": {
       "ad": "Bakır (LME)",
-      "fiyat": 12020.5,
+      "fiyat": 11844,
       "birim": "$/ton",
-      "degisim": 0.35,
-      "tarih": "2026-12-21",
-      "not": "LME 21 Aralık kapanışı; gün içi 11.982,5–12.077 aralığı"
+      "degisim": -1.47,
+      "tarih": "2026-12-22",
+      "not": "Gün içi 3 aylık LME (~18:10 TSİ); ABD çip kısıtlamalarıyla 12.000$ altına indi, gün içi zirve 12.072"
     },
     "BIST30": {
       "ad": "BIST 30",
-      "fiyat": 13994.49,
+      "fiyat": 13855.29,
       "birim": "puan",
-      "degisim": -0.43,
+      "degisim": -1.42,
       "tarih": "2026-12-22",
-      "not": "Gün içi, ~10:00 TSİ (15 dk gecikmeli)"
+      "not": "22 Aralık kapanışı"
     }
   },
-  "ozet": "USDT 1 dolar pegine yakın işlem görse de BTC ve altındaki düşüşlerin Tether'ın rezerv fazlasından 6 milyar doları aşkın kısmı silmiş olabileceğine dair haberler ve USDT piyasa değerinin 172 milyar doların altına inmesi rezerv kaygılarını yeniden gündeme getirdi; kriptoda ONDO 24 saatte %20'yi aşan düşüşünü sürdürürken BTC 45.000 dolar, SOL 57-58 dolar civarında seyretti. Ons altın %0,42 düşüşle 3.602 dolara, gram altın yaklaşık 6.067 TL'ye gerilerken USD/TL 51,45, euro/TL 55,14 oldu; LME bakır %0,35 artıyla 12.020 doların üzerinde kapanırken BIST 30 güne %0,43 ekside 13.994 puanla başladı, fonlarda ise AFA %2,14 ve URA (enerji) %1,62 günlük getiriyle öne çıktı."
+  "ozet": "ABD Kongresi'nin Çin'e çip ihracatı kısıtlamalarını onaylamasıyla risk iştahı zayıflarken LME bakır gün içinde 12.000 doların altına inerek 11.844 dolara geriledi, BIST 30 ise %1,42 düşüşle 13.855 puandan kapandı (BIST 100 %-1,52). Ons altın %0,24 düşüşle 3.627 dolar, gram altın 6.001 TL civarında yatay kalırken ons gümüş %0,39 gerileyerek 41,76 dolara indi ve USD/TL 51,46, euro/TL 55,13 oldu; kriptoda BTC 45.500 dolar civarında tutunurken SOL 57-58 dolara geriledi, ONDO ise Ondo Finance'e ilişkin bir Delaware mahkeme kararının ardından 24 saatte yaklaşık %20 düşerek 0,15 dolara indi."
 }
