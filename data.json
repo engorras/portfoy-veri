@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-22T21:30:00+03:00",
+  "guncelleme": "2026-12-23T10:30:00+03:00",
   "fonlar": {
     "KLU": {
       "fiyat": 5.4441,
@@ -7,58 +7,58 @@
       "tarih": "2026-12-22"
     },
     "ZPO": {
-      "fiyat": 1.177,
+      "fiyat": 1.1782,
       "gunluk": 0.1,
-      "tarih": "2026-12-22"
+      "tarih": "2026-12-23"
     },
     "GNP": {
-      "fiyat": 1.6556,
+      "fiyat": 1.6573,
       "gunluk": 0.1,
-      "tarih": "2026-12-22"
+      "tarih": "2026-12-23"
     },
     "URA": {
-      "fiyat": 1.4648,
-      "gunluk": 1.62,
-      "tarih": "2026-12-22"
+      "fiyat": 1.4428,
+      "gunluk": -1.5,
+      "tarih": "2026-12-23"
     },
     "IKV": {
-      "fiyat": 1.7041,
-      "gunluk": 0.1,
-      "tarih": "2026-12-22"
+      "fiyat": 1.7059,
+      "gunluk": 0.11,
+      "tarih": "2026-12-23"
     },
     "AFA": {
-      "fiyat": 1.2668,
-      "gunluk": 2.14,
-      "tarih": "2026-12-22"
+      "fiyat": 1.259,
+      "gunluk": -0.61,
+      "tarih": "2026-12-23"
     },
     "AFV": {
-      "fiyat": 0.5883,
-      "gunluk": 0.89,
-      "tarih": "2026-12-22"
+      "fiyat": 0.5927,
+      "gunluk": 0.74,
+      "tarih": "2026-12-23"
     },
     "GTM": {
-      "fiyat": 6.9582,
-      "gunluk": 0.98,
-      "tarih": "2026-12-21"
+      "fiyat": 6.8985,
+      "gunluk": -1.5,
+      "tarih": "2026-12-23"
     }
   },
   "izlenen": {
     "BAKIR": {
       "ad": "Bakır (LME)",
-      "fiyat": 11844,
+      "fiyat": 11961,
       "birim": "$/ton",
-      "degisim": -1.47,
+      "degisim": 0.8,
       "tarih": "2026-12-22",
-      "not": "Gün içi 3 aylık LME (~18:10 TSİ); ABD çip kısıtlamalarıyla 12.000$ altına indi, gün içi zirve 12.072"
+      "not": "LME resmi nakit kapanışı (22 Aralık); 3 aylık vadeli gün içinde 12.000$ altına sarkmıştı"
     },
     "BIST30": {
       "ad": "BIST 30",
-      "fiyat": 13855.29,
+      "fiyat": 13871.84,
       "birim": "puan",
-      "degisim": -1.42,
-      "tarih": "2026-12-22",
-      "not": "22 Aralık kapanışı"
+      "degisim": 0.12,
+      "tarih": "2026-12-23",
+      "not": "23 Aralık gün içi (~10:17 TSİ); önceki kapanış 13.855,29"
     }
   },
-  "ozet": "ABD Kongresi'nin Çin'e çip ihracatı kısıtlamalarını onaylamasıyla risk iştahı zayıflarken LME bakır gün içinde 12.000 doların altına inerek 11.844 dolara geriledi, BIST 30 ise %1,42 düşüşle 13.855 puandan kapandı (BIST 100 %-1,52). Ons altın %0,24 düşüşle 3.627 dolar, gram altın 6.001 TL civarında yatay kalırken ons gümüş %0,39 gerileyerek 41,76 dolara indi ve USD/TL 51,46, euro/TL 55,13 oldu; kriptoda BTC 45.500 dolar civarında tutunurken SOL 57-58 dolara geriledi, ONDO ise Ondo Finance'e ilişkin bir Delaware mahkeme kararının ardından 24 saatte yaklaşık %20 düşerek 0,15 dolara indi."
+  "ozet": "Kriptoda güçlü bir toparlanma yaşanırken BTC 24 saatte yaklaşık %5 yükselerek 47.100 dolara, SOL %5,8 artışla 61 dolara, BNB %2,4 artışla 450 dolara çıktı; ONDO ise Delaware mahkeme kararı sonrası haftalık %23 kayıpla 0,15 dolar civarında kalırken USDT 0,999 dolarla parite yakınında seyretti ve PAXG ile USDT için yeni bir delist ya da regülasyon haberi görülmedi. Altın yükselen enerji maliyetleri ve Fed beklentileriyle baskı altında kalarak ons %0,33 düşüşle 3.588 dolara, gram 5.946 TL'ye gerilerken USD/TL 51,49, euro/TL 55,16 oldu; BIST 30 dünkü %1,42 kaybın ardından güne %0,12 artıyla 13.872 puandan başladı, fonlarda URA enerji fonu ve GTM %1,50, AFA %0,61 geriledi, AFV %0,74 yükseldi ve LME bakır 22 Aralık resmi kapanışta %0,80 artışla 11.961 dolar oldu."
 }
