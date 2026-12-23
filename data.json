@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-23T10:30:00+03:00",
+  "guncelleme": "2026-12-24T00:25:00+03:00",
   "fonlar": {
     "KLU": {
-      "fiyat": 5.4441,
+      "fiyat": 5.4495,
       "gunluk": 0.1,
-      "tarih": "2026-12-22"
+      "tarih": "2026-12-23"
     },
     "ZPO": {
       "fiyat": 1.1782,
@@ -45,20 +45,19 @@
   "izlenen": {
     "BAKIR": {
       "ad": "Bakır (LME)",
-      "fiyat": 11961,
+      "fiyat": 11960.5,
       "birim": "$/ton",
-      "degisim": 0.8,
-      "tarih": "2026-12-22",
-      "not": "LME resmi nakit kapanışı (22 Aralık); 3 aylık vadeli gün içinde 12.000$ altına sarkmıştı"
+      "degisim": 0.15,
+      "tarih": "2026-12-23",
+      "not": "LME 3 aylık, 23 Aralık sabah (02:50 GMT) gün içi; 15 Aralık'ta 11.490 $ ile 1 yılın en düşüğü"
     },
     "BIST30": {
       "ad": "BIST 30",
-      "fiyat": 13871.84,
+      "fiyat": 13892.73,
       "birim": "puan",
-      "degisim": 0.12,
-      "tarih": "2026-12-23",
-      "not": "23 Aralık gün içi (~10:17 TSİ); önceki kapanış 13.855,29"
+      "degisim": 0.27,
+      "tarih": "2026-12-23"
     }
   },
-  "ozet": "Kriptoda güçlü bir toparlanma yaşanırken BTC 24 saatte yaklaşık %5 yükselerek 47.100 dolara, SOL %5,8 artışla 61 dolara, BNB %2,4 artışla 450 dolara çıktı; ONDO ise Delaware mahkeme kararı sonrası haftalık %23 kayıpla 0,15 dolar civarında kalırken USDT 0,999 dolarla parite yakınında seyretti ve PAXG ile USDT için yeni bir delist ya da regülasyon haberi görülmedi. Altın yükselen enerji maliyetleri ve Fed beklentileriyle baskı altında kalarak ons %0,33 düşüşle 3.588 dolara, gram 5.946 TL'ye gerilerken USD/TL 51,49, euro/TL 55,16 oldu; BIST 30 dünkü %1,42 kaybın ardından güne %0,12 artıyla 13.872 puandan başladı, fonlarda URA enerji fonu ve GTM %1,50, AFA %0,61 geriledi, AFV %0,74 yükseldi ve LME bakır 22 Aralık resmi kapanışta %0,80 artışla 11.961 dolar oldu."
+  "ozet": "PAXG ve USDT için yeni bir delist, regülasyon ya da peg bozulması haberi görülmezken altın yılbaşından bu yana yaklaşık %15 kayıpla 2013'ten bu yana en kötü yılına ilerliyor; gram altın 23 Aralık'ı %0,61 düşüşle 5.921 TL civarında tamamladı, USD/TL 51,49 ve euro/TL 55,09 ile yatay seyretti. Kriptoda BTC gün içinde %1,6 gerileyerek 47.200 dolar, BNB %3,2 düşüşle 445 dolar, SOL %2,2 düşüşle 59 dolar civarına inerken BIST 30 ABD PCE verisi öncesinde günü %0,27 artışla 13.893 puandan kapattı; fonlarda URA enerji fonu %1,50 geriledi, AFV %0,74 yükseldi, LME bakır ise 15 Aralık'taki 1 yılın en düşüğünden toparlanarak 12.000 dolar civarında dalgalandı."
 }
