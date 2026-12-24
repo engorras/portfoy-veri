@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-24T10:35:00+03:00",
+  "guncelleme": "2026-12-24T21:30:00+03:00",
   "fonlar": {
     "KLU": {
       "fiyat": 5.4548,
@@ -32,32 +32,32 @@
       "tarih": "2026-12-24"
     },
     "AFV": {
-      "fiyat": 0.5927,
-      "gunluk": 0.74,
-      "tarih": "2026-12-23"
+      "fiyat": 0.5974,
+      "gunluk": 0.8,
+      "tarih": "2026-12-24"
     },
     "GTM": {
-      "fiyat": 6.8985,
-      "gunluk": -1.5,
-      "tarih": "2026-12-23"
+      "fiyat": 6.9086,
+      "gunluk": 0.15,
+      "tarih": "2026-12-24"
     }
   },
   "izlenen": {
     "BAKIR": {
       "ad": "Bakır (LME)",
-      "fiyat": 11960.5,
+      "fiyat": 11961.5,
       "birim": "$/ton",
-      "degisim": 0.15,
+      "degisim": -0.02,
       "tarih": "2026-12-23",
-      "not": "LME 3 aylık, 23 Aralık sabah (02:50 GMT) gün içi; 15 Aralık'ta 11.490 $ ile 1 yılın en düşüğü"
+      "not": "LME 23 Aralık kapanışı; 24 Aralık'ta COMEX bakır Los Bronces madeni kapanışıyla ~%0,8 yükseldi; 15 Aralık'ta 1 yılın en düşüğü"
     },
     "BIST30": {
       "ad": "BIST 30",
-      "fiyat": 13892.73,
+      "fiyat": 14071.11,
       "birim": "puan",
-      "degisim": 0.27,
-      "tarih": "2026-12-23"
+      "degisim": 1.28,
+      "tarih": "2026-12-24"
     }
   },
-  "ozet": "PAXG ve USDT için yeni bir delist, regülasyon ya da peg bozulması haberi görülmezken, ABD'de çekirdek PCE'nin Kasım'da yıllık %3,4 ile son üç yılın zirvesine çıkmasına rağmen ons altın 24 Aralık sabahı %0,5 artışla 3.639 dolara, gram altın yaklaşık %1 yükselişle yeniden 6.000 TL'nin üzerine (6.054 TL) çıktı; altın yine de yılı %16'nın üzerinde kayıpla 2013'ten bu yana en kötü yılına doğru ilerliyor. USD/TL %0,27 artışla 51,63, euro/TL 55,23 seviyesinde işlem görürken BTC Noel opsiyon vadesi öncesi 46-47 bin dolar bandında zayıf seyrini korudu; fonlarda AFA %0,18 yükselirken URA, KLU, ZPO, GNP ve IKV yaklaşık %0,10 getiri sağladı, BIST 30 son kapanışta %0,27 artışla 13.893 puanda, LME bakır ise 12.000 dolar civarında kaldı."
+  "ozet": "PAXG ve USDT için yeni bir delist, regülasyon ya da peg bozulması haberi görülmezken, 24 Aralık'ta Borsa İstanbul bankacılık endeksinin %2,96'lık yükselişi öncülüğünde güçlü kapandı ve BIST 30 %1,28 artışla 14.071 puana çıktı; ons altın 3.654 dolar, gram altın 6.076 TL civarında yatay-pozitif seyrederken USD/TL 51,62, euro/TL 55,20 seviyesinde kaldı. BTC, Noel opsiyon vadesi öncesi kısa pozisyon tasfiyeleriyle yeniden 48-49 bin dolar bandına toparlanırken, bakır Şili'de Los Bronces madeninin kapalı kalma kararıyla arz endişelerine bağlı yükseldi; fonlarda AFV %0,80, AFA %0,18 ve GTM %0,15 yükselirken KLU, ZPO, URA, GNP ve IKV yaklaşık %0,10 getiri sağladı."
 }
