@@ -1,35 +1,35 @@
 {
-  "guncelleme": "2026-12-24T00:25:00+03:00",
+  "guncelleme": "2026-12-24T10:35:00+03:00",
   "fonlar": {
     "KLU": {
-      "fiyat": 5.4495,
+      "fiyat": 5.4548,
       "gunluk": 0.1,
-      "tarih": "2026-12-23"
+      "tarih": "2026-12-24"
     },
     "ZPO": {
-      "fiyat": 1.1782,
+      "fiyat": 1.1794,
       "gunluk": 0.1,
-      "tarih": "2026-12-23"
+      "tarih": "2026-12-24"
     },
     "GNP": {
-      "fiyat": 1.6573,
+      "fiyat": 1.659,
       "gunluk": 0.1,
-      "tarih": "2026-12-23"
+      "tarih": "2026-12-24"
     },
     "URA": {
-      "fiyat": 1.4428,
-      "gunluk": -1.5,
-      "tarih": "2026-12-23"
+      "fiyat": 1.4442,
+      "gunluk": 0.1,
+      "tarih": "2026-12-24"
     },
     "IKV": {
-      "fiyat": 1.7059,
-      "gunluk": 0.11,
-      "tarih": "2026-12-23"
+      "fiyat": 1.7075,
+      "gunluk": 0.09,
+      "tarih": "2026-12-24"
     },
     "AFA": {
-      "fiyat": 1.259,
-      "gunluk": -0.61,
-      "tarih": "2026-12-23"
+      "fiyat": 1.2613,
+      "gunluk": 0.18,
+      "tarih": "2026-12-24"
     },
     "AFV": {
       "fiyat": 0.5927,
@@ -59,5 +59,5 @@
       "tarih": "2026-12-23"
     }
   },
-  "ozet": "PAXG ve USDT için yeni bir delist, regülasyon ya da peg bozulması haberi görülmezken altın yılbaşından bu yana yaklaşık %15 kayıpla 2013'ten bu yana en kötü yılına ilerliyor; gram altın 23 Aralık'ı %0,61 düşüşle 5.921 TL civarında tamamladı, USD/TL 51,49 ve euro/TL 55,09 ile yatay seyretti. Kriptoda BTC gün içinde %1,6 gerileyerek 47.200 dolar, BNB %3,2 düşüşle 445 dolar, SOL %2,2 düşüşle 59 dolar civarına inerken BIST 30 ABD PCE verisi öncesinde günü %0,27 artışla 13.893 puandan kapattı; fonlarda URA enerji fonu %1,50 geriledi, AFV %0,74 yükseldi, LME bakır ise 15 Aralık'taki 1 yılın en düşüğünden toparlanarak 12.000 dolar civarında dalgalandı."
+  "ozet": "PAXG ve USDT için yeni bir delist, regülasyon ya da peg bozulması haberi görülmezken, ABD'de çekirdek PCE'nin Kasım'da yıllık %3,4 ile son üç yılın zirvesine çıkmasına rağmen ons altın 24 Aralık sabahı %0,5 artışla 3.639 dolara, gram altın yaklaşık %1 yükselişle yeniden 6.000 TL'nin üzerine (6.054 TL) çıktı; altın yine de yılı %16'nın üzerinde kayıpla 2013'ten bu yana en kötü yılına doğru ilerliyor. USD/TL %0,27 artışla 51,63, euro/TL 55,23 seviyesinde işlem görürken BTC Noel opsiyon vadesi öncesi 46-47 bin dolar bandında zayıf seyrini korudu; fonlarda AFA %0,18 yükselirken URA, KLU, ZPO, GNP ve IKV yaklaşık %0,10 getiri sağladı, BIST 30 son kapanışta %0,27 artışla 13.893 puanda, LME bakır ise 12.000 dolar civarında kaldı."
 }
