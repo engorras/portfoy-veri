@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-24T21:30:00+03:00",
+  "guncelleme": "2026-12-25T13:45:00+03:00",
   "fonlar": {
     "KLU": {
       "fiyat": 5.4548,
@@ -7,24 +7,24 @@
       "tarih": "2026-12-24"
     },
     "ZPO": {
-      "fiyat": 1.1794,
+      "fiyat": 1.1806,
       "gunluk": 0.1,
-      "tarih": "2026-12-24"
+      "tarih": "2026-12-25"
     },
     "GNP": {
-      "fiyat": 1.659,
+      "fiyat": 1.6607,
       "gunluk": 0.1,
-      "tarih": "2026-12-24"
+      "tarih": "2026-12-25"
     },
     "URA": {
-      "fiyat": 1.4442,
-      "gunluk": 0.1,
-      "tarih": "2026-12-24"
+      "fiyat": 1.4595,
+      "gunluk": 1.06,
+      "tarih": "2026-12-25"
     },
     "IKV": {
-      "fiyat": 1.7075,
-      "gunluk": 0.09,
-      "tarih": "2026-12-24"
+      "fiyat": 1.7093,
+      "gunluk": 0.11,
+      "tarih": "2026-12-25"
     },
     "AFA": {
       "fiyat": 1.2613,
@@ -32,9 +32,9 @@
       "tarih": "2026-12-24"
     },
     "AFV": {
-      "fiyat": 0.5974,
-      "gunluk": 0.8,
-      "tarih": "2026-12-24"
+      "fiyat": 0.6001,
+      "gunluk": 0.45,
+      "tarih": "2026-12-25"
     },
     "GTM": {
       "fiyat": 6.9086,
@@ -45,19 +45,20 @@
   "izlenen": {
     "BAKIR": {
       "ad": "Bakır (LME)",
-      "fiyat": 11961.5,
+      "fiyat": 12042,
       "birim": "$/ton",
-      "degisim": -0.02,
-      "tarih": "2026-12-23",
-      "not": "LME 23 Aralık kapanışı; 24 Aralık'ta COMEX bakır Los Bronces madeni kapanışıyla ~%0,8 yükseldi; 15 Aralık'ta 1 yılın en düşüğü"
+      "degisim": 1.2,
+      "tarih": "2026-12-24",
+      "not": "LME 3 aylık, 24 Aralık seans içi (10:00 GMT); Şili Los Bronces madeni ocak ayına kadar kapalı kalacak; 15 Aralık'ta 1 yılın en düşüğü"
     },
     "BIST30": {
       "ad": "BIST 30",
-      "fiyat": 14071.11,
+      "fiyat": 14091.26,
       "birim": "puan",
-      "degisim": 1.28,
-      "tarih": "2026-12-24"
+      "degisim": 0.14,
+      "tarih": "2026-12-25",
+      "not": "25 Aralık seans içi (~10:00); 24 Aralık kapanışı 14.071,11"
     }
   },
-  "ozet": "PAXG ve USDT için yeni bir delist, regülasyon ya da peg bozulması haberi görülmezken, 24 Aralık'ta Borsa İstanbul bankacılık endeksinin %2,96'lık yükselişi öncülüğünde güçlü kapandı ve BIST 30 %1,28 artışla 14.071 puana çıktı; ons altın 3.654 dolar, gram altın 6.076 TL civarında yatay-pozitif seyrederken USD/TL 51,62, euro/TL 55,20 seviyesinde kaldı. BTC, Noel opsiyon vadesi öncesi kısa pozisyon tasfiyeleriyle yeniden 48-49 bin dolar bandına toparlanırken, bakır Şili'de Los Bronces madeninin kapalı kalma kararıyla arz endişelerine bağlı yükseldi; fonlarda AFV %0,80, AFA %0,18 ve GTM %0,15 yükselirken KLU, ZPO, URA, GNP ve IKV yaklaşık %0,10 getiri sağladı."
+  "ozet": "PAXG ve USDT için yeni bir peg bozulması haberi görülmezken MiCA kapsamında Bybit EU'nun USDT spot paritelerini 8 Ocak 2027'de kaldırma takvimi sürüyor; BTC Noel'deki yaklaşık 12,6 milyar dolarlık opsiyon vadesi sırasında %4 yükselişle 49,5 bin dolar civarına çıkarken BNB %2 artışla 467 dolar civarına geldi. Ons altın 3.637 dolar, gram altın 6.031 TL ile hafif ekside, USD/TL 51,62 ve euro/TL 55,30 ile yatay seyrederken BIST 30 Noel nedeniyle sığ seansa %0,14 artıyla 14.091 puandan başladı ve LME bakır Şili'deki Los Bronces madeninin ocak ayına kadar kapalı kalmasıyla yeniden 12.000 doların üzerine çıktı; fonlarda URA %1,06, AFV %0,45 yükselirken GNP, ZPO ve IKV %0,10-0,11 getiri sağladı."
 }
