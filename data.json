@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-25T13:45:00+03:00",
+  "guncelleme": "2026-12-25T21:30:00+03:00",
   "fonlar": {
     "KLU": {
       "fiyat": 5.4548,
@@ -37,9 +37,9 @@
       "tarih": "2026-12-25"
     },
     "GTM": {
-      "fiyat": 6.9086,
-      "gunluk": 0.15,
-      "tarih": "2026-12-24"
+      "fiyat": 6.9791,
+      "gunluk": 1.02,
+      "tarih": "2026-12-25"
     }
   },
   "izlenen": {
@@ -49,16 +49,16 @@
       "birim": "$/ton",
       "degisim": 1.2,
       "tarih": "2026-12-24",
-      "not": "LME 3 aylık, 24 Aralık seans içi (10:00 GMT); Şili Los Bronces madeni ocak ayına kadar kapalı kalacak; 15 Aralık'ta 1 yılın en düşüğü"
+      "not": "LME 3 aylık, 24 Aralık seans içi; LME 25 Aralık'ta Noel nedeniyle kapalı; 15 Aralık'ta 1 yılın en düşüğü (11.510,5 $)"
     },
     "BIST30": {
       "ad": "BIST 30",
-      "fiyat": 14091.26,
+      "fiyat": 14020.53,
       "birim": "puan",
-      "degisim": 0.14,
+      "degisim": -0.36,
       "tarih": "2026-12-25",
-      "not": "25 Aralık seans içi (~10:00); 24 Aralık kapanışı 14.071,11"
+      "not": "25 Aralık kapanışı; düşük hacimli Noel seansı, bankacılık endeksi %1,00 arttı"
     }
   },
-  "ozet": "PAXG ve USDT için yeni bir peg bozulması haberi görülmezken MiCA kapsamında Bybit EU'nun USDT spot paritelerini 8 Ocak 2027'de kaldırma takvimi sürüyor; BTC Noel'deki yaklaşık 12,6 milyar dolarlık opsiyon vadesi sırasında %4 yükselişle 49,5 bin dolar civarına çıkarken BNB %2 artışla 467 dolar civarına geldi. Ons altın 3.637 dolar, gram altın 6.031 TL ile hafif ekside, USD/TL 51,62 ve euro/TL 55,30 ile yatay seyrederken BIST 30 Noel nedeniyle sığ seansa %0,14 artıyla 14.091 puandan başladı ve LME bakır Şili'deki Los Bronces madeninin ocak ayına kadar kapalı kalmasıyla yeniden 12.000 doların üzerine çıktı; fonlarda URA %1,06, AFV %0,45 yükselirken GNP, ZPO ve IKV %0,10-0,11 getiri sağladı."
+  "ozet": "PAXG ve USDT için yeni bir peg bozulması haberi yok, ancak MiCA kapsamında Bybit EU'nun USDT spot paritelerini 8 Ocak 2027'de kaldırma takvimi sürüyor; BTC Noel'deki opsiyon vadesi sırasında yaklaşık %5 yükselişle 50 bin dolar civarına dönerken SOL %1,6 artışla 61 dolar, BNB yaklaşık %3 yükselişte. Ons altın sabah %1,3 artışla 3.730 dolar, gram altın 6.125 TL civarına çıkarken USD/TL 51,61'de yatay, euro/TL %0,20 artışla 55,21 oldu; BIST 30 düşük hacimli Noel seansını %0,36 düşüşle 14.020 puandan kapattı, bakır LME tatili nedeniyle 12.000 doların hemen üzerinde sabit kaldı, fonlarda GTM %1,02 ve URA %1,06 yükselirken GNP, ZPO ve IKV %0,10-0,11 getiri sağladı."
 }
