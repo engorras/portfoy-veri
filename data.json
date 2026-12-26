@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-25T21:30:00+03:00",
+  "guncelleme": "2026-12-26T10:19:00+03:00",
   "fonlar": {
     "KLU": {
-      "fiyat": 5.4548,
+      "fiyat": 5.46,
       "gunluk": 0.1,
-      "tarih": "2026-12-24"
+      "tarih": "2026-12-25"
     },
     "ZPO": {
       "fiyat": 1.1806,
@@ -27,9 +27,9 @@
       "tarih": "2026-12-25"
     },
     "AFA": {
-      "fiyat": 1.2613,
-      "gunluk": 0.18,
-      "tarih": "2026-12-24"
+      "fiyat": 1.2773,
+      "gunluk": 1.27,
+      "tarih": "2026-12-25"
     },
     "AFV": {
       "fiyat": 0.6001,
@@ -43,14 +43,6 @@
     }
   },
   "izlenen": {
-    "BAKIR": {
-      "ad": "Bakır (LME)",
-      "fiyat": 12042,
-      "birim": "$/ton",
-      "degisim": 1.2,
-      "tarih": "2026-12-24",
-      "not": "LME 3 aylık, 24 Aralık seans içi; LME 25 Aralık'ta Noel nedeniyle kapalı; 15 Aralık'ta 1 yılın en düşüğü (11.510,5 $)"
-    },
     "BIST30": {
       "ad": "BIST 30",
       "fiyat": 14020.53,
@@ -60,5 +52,5 @@
       "not": "25 Aralık kapanışı; düşük hacimli Noel seansı, bankacılık endeksi %1,00 arttı"
     }
   },
-  "ozet": "PAXG ve USDT için yeni bir peg bozulması haberi yok, ancak MiCA kapsamında Bybit EU'nun USDT spot paritelerini 8 Ocak 2027'de kaldırma takvimi sürüyor; BTC Noel'deki opsiyon vadesi sırasında yaklaşık %5 yükselişle 50 bin dolar civarına dönerken SOL %1,6 artışla 61 dolar, BNB yaklaşık %3 yükselişte. Ons altın sabah %1,3 artışla 3.730 dolar, gram altın 6.125 TL civarına çıkarken USD/TL 51,61'de yatay, euro/TL %0,20 artışla 55,21 oldu; BIST 30 düşük hacimli Noel seansını %0,36 düşüşle 14.020 puandan kapattı, bakır LME tatili nedeniyle 12.000 doların hemen üzerinde sabit kaldı, fonlarda GTM %1,02 ve URA %1,06 yükselirken GNP, ZPO ve IKV %0,10-0,11 getiri sağladı."
+  "ozet": "PAXG ve USDT için yeni bir peg bozulması haberi yok, ancak MiCA kapsamında Bybit EU'nun USDT işlemlerini 8 Ocak'ta sonlandırma takvimi sürüyor; hafta sonu kripto tarafında BTC %0,7 düşüşle 48.900 dolar civarına, SOL %2,3 düşüşle 59,8 dolara, BNB %0,5 düşüşle 461 dolara geriledi. Son işlem günü olan 25 Aralık'ta BIST 30 düşük hacimli Noel seansını %0,36 düşüşle 14.020 puandan kapatırken, fonlarda AFA %1,27, URA %1,06 ve GTM %1,02 yükseldi, KLU, GNP, ZPO ve IKV ise %0,10-0,11 getiri sağladı."
 }
