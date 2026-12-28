@@ -1,24 +1,56 @@
 {
-  "guncelleme": "2026-12-28T10:30:00+03:00",
+  "guncelleme": "2026-12-28T21:15:00+03:00",
   "fonlar": {
-    "KLU": {"fiyat": 5.4763, "gunluk": 0.30, "tarih": "2026-12-28"},
-    "ZPO": {"fiyat": 1.1842, "gunluk": 0.31, "tarih": "2026-12-28"},
-    "GNP": {"fiyat": 1.6657, "gunluk": 0.30, "tarih": "2026-12-28"},
-    "URA": {"fiyat": 1.4685, "gunluk": 0.61, "tarih": "2026-12-28"},
-    "IKV": {"fiyat": 1.7147, "gunluk": 0.31, "tarih": "2026-12-28"},
-    "AFA": {"fiyat": 1.2782, "gunluk": 0.07, "tarih": "2026-12-28"},
-    "AFV": {"fiyat": 0.6016, "gunluk": 0.25, "tarih": "2026-12-28"},
-    "GTM": {"fiyat": 6.9824, "gunluk": 0.05, "tarih": "2026-12-28"}
+    "KLU": {
+      "fiyat": 5.4763,
+      "gunluk": 0.3,
+      "tarih": "2026-12-28"
+    },
+    "ZPO": {
+      "fiyat": 1.1842,
+      "gunluk": 0.31,
+      "tarih": "2026-12-28"
+    },
+    "GNP": {
+      "fiyat": 1.6657,
+      "gunluk": 0.3,
+      "tarih": "2026-12-28"
+    },
+    "URA": {
+      "fiyat": 1.4685,
+      "gunluk": 0.61,
+      "tarih": "2026-12-28"
+    },
+    "IKV": {
+      "fiyat": 1.7147,
+      "gunluk": 0.31,
+      "tarih": "2026-12-28"
+    },
+    "AFA": {
+      "fiyat": 1.2782,
+      "gunluk": 0.07,
+      "tarih": "2026-12-28"
+    },
+    "AFV": {
+      "fiyat": 0.6016,
+      "gunluk": 0.25,
+      "tarih": "2026-12-28"
+    },
+    "GTM": {
+      "fiyat": 6.9824,
+      "gunluk": 0.05,
+      "tarih": "2026-12-28"
+    }
   },
   "izlenen": {
     "BIST30": {
       "ad": "BIST 30",
-      "fiyat": 14020.53,
+      "fiyat": 13983.25,
       "birim": "puan",
-      "degisim": -0.36,
-      "tarih": "2026-12-25",
-      "not": "Son kapanış 25 Aralık; 28 Aralık sabahı endeks yaklaşık %0,2 ekside işlem görüyor, VİOP kontratı 14.082'den açıldı"
+      "degisim": -0.27,
+      "tarih": "2026-12-28",
+      "not": "28 Aralık kapanışı; bazı veri sağlayıcılarda düşüş %0,58-0,62 görünüyor, kesin değer için Borsa İstanbul verisine bakılmalı"
     }
   },
-  "ozet": "PAXG ve USDT için yeni bir delist, regülasyon ya da peg bozulması haberi görülmedi; altın haftaya sert düşüşle başlayarak ons %1,2-1,4 gerileyip 3.590 dolara, gram altın 6.000 TL'nin altına (yaklaşık 5.960 TL) inerken dolar/TL 51,64 ve euro/TL 55,29 ile sınırlı yükseldi. Kripto tarafında BTC 48.500-49.300 dolar aralığında 'aşırı korku' ortamında zayıf seyrederken BIST 30 haftaya hafif ekside başladı; fonlarda URA %0,61 ile öne çıktı, KLU, GNP, ZPO ve IKV hafta sonu birikimiyle %0,30-0,31 getiri sağladı."
+  "ozet": "PAXG için yeni bir haber yok, USDT'de delist ya da peg bozulması görülmedi ancak Dubai DIFC'de 1 Ocak 2027'de yürürlüğe girecek stablecoin kuralı, rezervinde altın ve BTC bulunan USDT'nin bölgedeki bazı düzenlenmiş işlemlerde kullanımını kısıtlayabilir; altın ABD'nin Küba'ya yönelik hava saldırıları haberleriyle sert düşerek ons %1,1-1,4 gerileyip yaklaşık 3.590-3.605 dolara, gram altın 5.970-5.990 TL'ye inerken gümüş %0,9 geriledi, dolar/TL 51,64 ve euro/TL 55,15 civarında yatay kaldı. BTC %1 düşüşle 48.500-48.700 dolar bandında 50 bin doların altında zayıf seyrederken BIST 30 %0,27 düşüşle 13.983 puandan kapandı; fonlarda URA %0,61 ile öne çıktı, KLU, GNP, ZPO ve IKV %0,30-0,31 getiri sağladı."
 }
