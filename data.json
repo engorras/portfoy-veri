@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-29T13:25:00+03:00",
+  "guncelleme": "2026-12-29T21:20:00+03:00",
   "fonlar": {
     "KLU": {
       "fiyat": 5.4818,
@@ -9,11 +9,6 @@
     "ZPO": {
       "fiyat": 1.1854,
       "gunluk": 0.1,
-      "tarih": "2026-12-29"
-    },
-    "GNP": {
-      "fiyat": 1.6671,
-      "gunluk": 0.08,
       "tarih": "2026-12-29"
     },
     "URA": {
@@ -40,17 +35,22 @@
       "fiyat": 6.9639,
       "gunluk": -0.26,
       "tarih": "2026-12-29"
+    },
+    "SGT": {
+      "fiyat": 2.335,
+      "gunluk": -0.38,
+      "tarih": "2026-12-29"
     }
   },
   "izlenen": {
     "BIST30": {
       "ad": "BIST 30",
-      "fiyat": 13983.25,
+      "fiyat": 14570.13,
       "birim": "puan",
-      "degisim": -0.27,
-      "tarih": "2026-12-28",
-      "not": "28 Aralık kapanışı (son tamamlanan seans); 29 Aralık'ta BIST 100 güne %0,24 yükselişle 11.070 puandan başladı"
+      "degisim": 4.2,
+      "tarih": "2026-12-29",
+      "not": "29 Aralık kapanışı; BIST 100 %3,92 yükselişle 11.475,92 puandan kapandı"
     }
   },
-  "ozet": "PAXG ve USDT için delist, regülasyon ya da peg bozulması haberi yok (USDT ~0,999 dolar); altın önceki günkü sert düşüşün ardından toparlanarak ons %0,6 artışla 3.615 dolara, gram altın %0,7 artışla 6.007 TL'ye çıkarken dolar/TL 51,68 ve euro/TL 55,16 ile yatay seyretti. BTC %1,3 yükselişle 49.000 dolar civarına, BNB %1 artışla 463 dolara çıkarken BIST 100 güne %0,24 yükselişle başladı; fonlarda KLU ve ZPO %0,10, GNP %0,08 getiri sağlarken GTM %0,26, URA enerji fonu %0,04 geriledi."
+  "ozet": "PAXG ve USDT için delist, regülasyon ya da peg bozulması haberine rastlanmadı; ABD'nin Havana'yı vurmasının ardından altına yönelen güvenli liman talebi kısa sürünce ons altın %0,9 düşüşle 3.590 dolar civarına, gram altın %0,45 düşüşle 5.941 TL'ye gerilerken dolar/TL 51,68 ve euro/TL 55,21 ile yatay kaldı. Borsa İstanbul'da bankacılık ve ASELS öncülüğündeki alımlarla BIST 30 %4,20, BIST 100 %3,92 yükselirken BTC gün içinde 49 bin dolardan 48 bin dolar civarına geriledi; fonlarda KLU ve ZPO %0,10, IKV %0,07 getiri sağlarken SGT siber güvenlik fonu %0,38, URA enerji fonu %0,04 değer kaybetti."
 }
