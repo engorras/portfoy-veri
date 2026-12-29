@@ -1,30 +1,30 @@
 {
-  "guncelleme": "2026-12-28T21:15:00+03:00",
+  "guncelleme": "2026-12-29T13:25:00+03:00",
   "fonlar": {
     "KLU": {
-      "fiyat": 5.4763,
-      "gunluk": 0.3,
-      "tarih": "2026-12-28"
+      "fiyat": 5.4818,
+      "gunluk": 0.1,
+      "tarih": "2026-12-29"
     },
     "ZPO": {
-      "fiyat": 1.1842,
-      "gunluk": 0.31,
-      "tarih": "2026-12-28"
+      "fiyat": 1.1854,
+      "gunluk": 0.1,
+      "tarih": "2026-12-29"
     },
     "GNP": {
-      "fiyat": 1.6657,
-      "gunluk": 0.3,
-      "tarih": "2026-12-28"
+      "fiyat": 1.6671,
+      "gunluk": 0.08,
+      "tarih": "2026-12-29"
     },
     "URA": {
-      "fiyat": 1.4685,
-      "gunluk": 0.61,
-      "tarih": "2026-12-28"
+      "fiyat": 1.4679,
+      "gunluk": -0.04,
+      "tarih": "2026-12-29"
     },
     "IKV": {
-      "fiyat": 1.7147,
-      "gunluk": 0.31,
-      "tarih": "2026-12-28"
+      "fiyat": 1.7158,
+      "gunluk": 0.07,
+      "tarih": "2026-12-29"
     },
     "AFA": {
       "fiyat": 1.2782,
@@ -37,9 +37,9 @@
       "tarih": "2026-12-28"
     },
     "GTM": {
-      "fiyat": 6.9824,
-      "gunluk": 0.05,
-      "tarih": "2026-12-28"
+      "fiyat": 6.9639,
+      "gunluk": -0.26,
+      "tarih": "2026-12-29"
     }
   },
   "izlenen": {
@@ -49,8 +49,8 @@
       "birim": "puan",
       "degisim": -0.27,
       "tarih": "2026-12-28",
-      "not": "28 Aralık kapanışı; bazı veri sağlayıcılarda düşüş %0,58-0,62 görünüyor, kesin değer için Borsa İstanbul verisine bakılmalı"
+      "not": "28 Aralık kapanışı (son tamamlanan seans); 29 Aralık'ta BIST 100 güne %0,24 yükselişle 11.070 puandan başladı"
     }
   },
-  "ozet": "PAXG için yeni bir haber yok, USDT'de delist ya da peg bozulması görülmedi ancak Dubai DIFC'de 1 Ocak 2027'de yürürlüğe girecek stablecoin kuralı, rezervinde altın ve BTC bulunan USDT'nin bölgedeki bazı düzenlenmiş işlemlerde kullanımını kısıtlayabilir; altın ABD'nin Küba'ya yönelik hava saldırıları haberleriyle sert düşerek ons %1,1-1,4 gerileyip yaklaşık 3.590-3.605 dolara, gram altın 5.970-5.990 TL'ye inerken gümüş %0,9 geriledi, dolar/TL 51,64 ve euro/TL 55,15 civarında yatay kaldı. BTC %1 düşüşle 48.500-48.700 dolar bandında 50 bin doların altında zayıf seyrederken BIST 30 %0,27 düşüşle 13.983 puandan kapandı; fonlarda URA %0,61 ile öne çıktı, KLU, GNP, ZPO ve IKV %0,30-0,31 getiri sağladı."
+  "ozet": "PAXG ve USDT için delist, regülasyon ya da peg bozulması haberi yok (USDT ~0,999 dolar); altın önceki günkü sert düşüşün ardından toparlanarak ons %0,6 artışla 3.615 dolara, gram altın %0,7 artışla 6.007 TL'ye çıkarken dolar/TL 51,68 ve euro/TL 55,16 ile yatay seyretti. BTC %1,3 yükselişle 49.000 dolar civarına, BNB %1 artışla 463 dolara çıkarken BIST 100 güne %0,24 yükselişle başladı; fonlarda KLU ve ZPO %0,10, GNP %0,08 getiri sağlarken GTM %0,26, URA enerji fonu %0,04 geriledi."
 }
