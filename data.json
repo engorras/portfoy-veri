@@ -1,24 +1,24 @@
 {
-  "guncelleme": "2026-12-30T10:40:00+03:00",
+  "guncelleme": "2026-12-30T21:30:00+03:00",
   "fonlar": {
     "KLU": {"fiyat": 5.4872, "gunluk": 0.10, "tarih": "2026-12-30"},
     "ZPO": {"fiyat": 1.1866, "gunluk": 0.10, "tarih": "2026-12-30"},
-    "URA": {"fiyat": 1.5159, "gunluk": 3.27, "tarih": "2026-12-30"},
+    "URA": {"fiyat": 1.5166, "gunluk": 3.31, "tarih": "2026-12-30"},
     "IKV": {"fiyat": 1.7178, "gunluk": 0.12, "tarih": "2026-12-30"},
     "AFA": {"fiyat": 1.2799, "gunluk": 0.38, "tarih": "2026-12-30"},
     "AFV": {"fiyat": 0.6044, "gunluk": 0.33, "tarih": "2026-12-30"},
-    "GTM": {"fiyat": 6.9639, "gunluk": -0.26, "tarih": "2026-12-29"},
-    "SGT": {"fiyat": 2.385, "gunluk": 2.14, "tarih": "2026-12-30"}
+    "GTM": {"fiyat": 7.2028, "gunluk": 3.43, "tarih": "2026-12-30"},
+    "SGT": {"fiyat": 2.3850, "gunluk": 2.14, "tarih": "2026-12-30"}
   },
   "izlenen": {
     "BIST30": {
       "ad": "BIST 30",
-      "fiyat": 14570.13,
+      "fiyat": 14586.36,
       "birim": "puan",
-      "degisim": 4.2,
-      "tarih": "2026-12-29",
-      "not": "29 Aralık kapanışı; 30 Aralık seansı henüz kapanmadı"
+      "degisim": 0.11,
+      "tarih": "2026-12-30",
+      "not": "30 Aralık kapanışı; önceki gün %4,20 yükselmişti"
     }
   },
-  "ozet": "PAXG ve USDT için delist, regülasyon ya da peg bozulması haberine rastlanmadı (USDT arzı gerilerken piyasa payı rekor kırdı); son iki günde yaklaşık %2,5 değer kaybeden ons altın 3.550 dolar civarında tutunurken gram altın sabah %0,8 toparlanarak 5.934 TL'ye çıktı, dolar/TL 51,70 ve euro/TL 55,08 ile yatay seyretti. Kriptoda BTC %1 düşüşle 48.700 dolar, BNB %0,7 düşüşle 460 dolar civarına gerilerken SOL 60 dolarda yatay kaldı; fonlarda URA enerji fonu %3,27, SGT siber güvenlik fonu %2,14 yükselirken AFA %0,38, AFV %0,33 getiri sağladı, BIST 30 ise önceki günü %4,20 yükselişle kapatmıştı."
+  "ozet": "PAXG ve USDT için delist, regülasyon ya da peg bozulması haberine rastlanmadı; ons altın 3.548 dolar civarında yatay seyrederken kilogram altın günü %1,36 düşüşle kapattı (gram yaklaşık 5.930 TL), dolar/TL 51,7 seviyesinde sınırlı yükseldi ve euro/dolar paritesi 1,06 civarında kaldı. Kriptoda BTC yaklaşık %1,5-2 gerileyerek 48.000 dolar bandına inerken fonlarda GTM %3,43, URA enerji fonu %3,31 ve SGT siber güvenlik fonu %2,14 yükseldi; BIST 30 ise önceki günkü %4,20'lik sıçramanın ardından %0,11 artışla 14.586 puandan kapandı."
 }
