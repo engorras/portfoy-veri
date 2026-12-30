@@ -1,46 +1,14 @@
 {
-  "guncelleme": "2026-12-29T21:20:00+03:00",
+  "guncelleme": "2026-12-30T10:40:00+03:00",
   "fonlar": {
-    "KLU": {
-      "fiyat": 5.4818,
-      "gunluk": 0.1,
-      "tarih": "2026-12-29"
-    },
-    "ZPO": {
-      "fiyat": 1.1854,
-      "gunluk": 0.1,
-      "tarih": "2026-12-29"
-    },
-    "URA": {
-      "fiyat": 1.4679,
-      "gunluk": -0.04,
-      "tarih": "2026-12-29"
-    },
-    "IKV": {
-      "fiyat": 1.7158,
-      "gunluk": 0.07,
-      "tarih": "2026-12-29"
-    },
-    "AFA": {
-      "fiyat": 1.2782,
-      "gunluk": 0.07,
-      "tarih": "2026-12-28"
-    },
-    "AFV": {
-      "fiyat": 0.6016,
-      "gunluk": 0.25,
-      "tarih": "2026-12-28"
-    },
-    "GTM": {
-      "fiyat": 6.9639,
-      "gunluk": -0.26,
-      "tarih": "2026-12-29"
-    },
-    "SGT": {
-      "fiyat": 2.335,
-      "gunluk": -0.38,
-      "tarih": "2026-12-29"
-    }
+    "KLU": {"fiyat": 5.4872, "gunluk": 0.10, "tarih": "2026-12-30"},
+    "ZPO": {"fiyat": 1.1866, "gunluk": 0.10, "tarih": "2026-12-30"},
+    "URA": {"fiyat": 1.5159, "gunluk": 3.27, "tarih": "2026-12-30"},
+    "IKV": {"fiyat": 1.7178, "gunluk": 0.12, "tarih": "2026-12-30"},
+    "AFA": {"fiyat": 1.2799, "gunluk": 0.38, "tarih": "2026-12-30"},
+    "AFV": {"fiyat": 0.6044, "gunluk": 0.33, "tarih": "2026-12-30"},
+    "GTM": {"fiyat": 6.9639, "gunluk": -0.26, "tarih": "2026-12-29"},
+    "SGT": {"fiyat": 2.385, "gunluk": 2.14, "tarih": "2026-12-30"}
   },
   "izlenen": {
     "BIST30": {
@@ -49,8 +17,8 @@
       "birim": "puan",
       "degisim": 4.2,
       "tarih": "2026-12-29",
-      "not": "29 Aralık kapanışı; BIST 100 %3,92 yükselişle 11.475,92 puandan kapandı"
+      "not": "29 Aralık kapanışı; 30 Aralık seansı henüz kapanmadı"
     }
   },
-  "ozet": "PAXG ve USDT için delist, regülasyon ya da peg bozulması haberine rastlanmadı; ABD'nin Havana'yı vurmasının ardından altına yönelen güvenli liman talebi kısa sürünce ons altın %0,9 düşüşle 3.590 dolar civarına, gram altın %0,45 düşüşle 5.941 TL'ye gerilerken dolar/TL 51,68 ve euro/TL 55,21 ile yatay kaldı. Borsa İstanbul'da bankacılık ve ASELS öncülüğündeki alımlarla BIST 30 %4,20, BIST 100 %3,92 yükselirken BTC gün içinde 49 bin dolardan 48 bin dolar civarına geriledi; fonlarda KLU ve ZPO %0,10, IKV %0,07 getiri sağlarken SGT siber güvenlik fonu %0,38, URA enerji fonu %0,04 değer kaybetti."
+  "ozet": "PAXG ve USDT için delist, regülasyon ya da peg bozulması haberine rastlanmadı (USDT arzı gerilerken piyasa payı rekor kırdı); son iki günde yaklaşık %2,5 değer kaybeden ons altın 3.550 dolar civarında tutunurken gram altın sabah %0,8 toparlanarak 5.934 TL'ye çıktı, dolar/TL 51,70 ve euro/TL 55,08 ile yatay seyretti. Kriptoda BTC %1 düşüşle 48.700 dolar, BNB %0,7 düşüşle 460 dolar civarına gerilerken SOL 60 dolarda yatay kaldı; fonlarda URA enerji fonu %3,27, SGT siber güvenlik fonu %2,14 yükselirken AFA %0,38, AFV %0,33 getiri sağladı, BIST 30 ise önceki günü %4,20 yükselişle kapatmıştı."
 }
