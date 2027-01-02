@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-02T10:25:00+03:00",
+  "guncelleme": "2027-01-02T21:20:00+03:00",
   "fonlar": {
     "KLU": {
       "fiyat": 5.4927,
@@ -52,5 +52,5 @@
       "not": "Yılın son seansı kapanışı (AA); 1 Ocak resmî tatil, Borsa İstanbul kapalı"
     }
   },
-  "ozet": "USDT tarafında, ESMA'nın MiCA kapsamında yetkisiz stablecoin'ler için AB'deki kripto hizmet sağlayıcılarına tanıdığı üç aylık uyum süresi 8 Ocak 2027'de doluyor (bireysel cüzdanları kapsamayan bu adım için peg bozulması haberi yok, PAXG için yeni bir gelişme görülmedi); kriptoda BTC son 24 saatte yaklaşık %4,5 düşüşle 46.800 dolar civarına inerek son 30 günlük kaybını %20'ye yaklaştırırken BNB (446 dolar) ve SOL (57 dolar) de %4 civarında geriledi. Hafta sonunda dolar/TL 51,84, euro/TL 55,30 ve gram altın yaklaşık 5.964 TL ile önceki güne yakın seviyelerde kalırken, 1 Ocak tatili nedeniyle fonlar ve BIST 30 (yılın son seansında %2,25 yükselişle 14.915 puan) 31 Aralık verisinde bulunuyor; son işlem gününde SGT siber güvenlik fonu %2,17 kazanıp URA enerji fonu %1,09 geriledi."
+  "ozet": "USDT tarafında peg bozulması haberi yok, ancak düzenleyici takvim yaklaşıyor: AB'de MiCA kapsamında yetkisiz stablecoin'ler için kripto hizmet sağlayıcılarına tanınan uyum süresi 8 Ocak'ta doluyor, ABD'de ise GENIUS Yasası'yla platformların USDT sunabilmesi için ihraççının dondurma/el koyma emirlerine uyabilmesi şartı 18 Ocak'ta devreye giriyor (PAXG için yeni bir gelişme görülmedi). ABD ve İsrail'in yılbaşı gecesi İran'a düzenlediği bildirilen saldırılarla kriptoda aşırı korku hâkim olurken BTC 46.300 dolara kadar gerileyip 47 bin dolar civarına döndü ve SOL yaklaşık %5 düştü; hafta sonunda dolar/TL 51,84, euro/TL 55,30 ve gram altın %0,2 artışla 5.964 TL'de bulunurken, fonlar ve BIST 30 (yılın son seansında %2,25 yükselişle 14.915 puan) 31 Aralık verisinde kaldı ve o gün SGT siber güvenlik fonu %2,17 kazanıp URA enerji fonu %1,09 geriledi."
 }
