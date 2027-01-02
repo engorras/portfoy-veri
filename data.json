@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-01T21:20:00+03:00",
+  "guncelleme": "2027-01-02T10:25:00+03:00",
   "fonlar": {
     "KLU": {
       "fiyat": 5.4927,
@@ -52,5 +52,5 @@
       "not": "Yılın son seansı kapanışı (AA); 1 Ocak resmî tatil, Borsa İstanbul kapalı"
     }
   },
-  "ozet": "PAXG ve USDT için yeni bir delist, regülasyon ya da peg bozulması haberi görülmedi; 1 Ocak resmî tatilinde Borsa İstanbul ve TEFAS kapalı olduğundan fonlar ile BIST 30 (yılın son seansında %2,25 yükselişle 14.915 puan) 31 Aralık verisinde kalırken, yeni yılın ilk gününde gram altın yaklaşık 5.964 TL, ons altın 3.580 dolar, dolar/TL 51,84 ve euro/TL 55,30 seviyesinde bulunuyor. Kriptoda BTC son 24 saatte yaklaşık %4 gerileyerek 49.100 dolar civarına inerken, fonlarda son işlem gününde SGT siber güvenlik fonu %2,17 kazanıp URA enerji fonu %1,09 geriledi, para piyasası fonları KLU, ZPO ve IKV ise %0,10 getiri verdi."
+  "ozet": "USDT tarafında, ESMA'nın MiCA kapsamında yetkisiz stablecoin'ler için AB'deki kripto hizmet sağlayıcılarına tanıdığı üç aylık uyum süresi 8 Ocak 2027'de doluyor (bireysel cüzdanları kapsamayan bu adım için peg bozulması haberi yok, PAXG için yeni bir gelişme görülmedi); kriptoda BTC son 24 saatte yaklaşık %4,5 düşüşle 46.800 dolar civarına inerek son 30 günlük kaybını %20'ye yaklaştırırken BNB (446 dolar) ve SOL (57 dolar) de %4 civarında geriledi. Hafta sonunda dolar/TL 51,84, euro/TL 55,30 ve gram altın yaklaşık 5.964 TL ile önceki güne yakın seviyelerde kalırken, 1 Ocak tatili nedeniyle fonlar ve BIST 30 (yılın son seansında %2,25 yükselişle 14.915 puan) 31 Aralık verisinde bulunuyor; son işlem gününde SGT siber güvenlik fonu %2,17 kazanıp URA enerji fonu %1,09 geriledi."
 }
